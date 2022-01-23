@@ -8,6 +8,22 @@ cURL
 curl 'https://api.cybertino.io/connect/' -H 'Accept-Encoding: gzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{"query":"query {\n  recommendations(address: \"0x8ddD03b89116ba89E28Ef703fe037fF77451e38E\") {\n    data {\n      list {\n        address\n        recommendationReason\n      }\n    }\n  }\n}"}' --compressed
 ```
 
+Axios
+
+```javascript
+async function getRequest() {
+  let headers = {
+    "curl https": "://api.cybertino.io/connect/' Accept-Encodinggzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{\"query\":\"query {n  recommendations(address: \"0x8ddD03b89116ba89E28Ef703fe037fF77451e38E\") {n    data {n      list {n        addressn        recommendationReasonn      }n    }n  }n}\"}' --compressed"
+}
+
+    const response = await axios({
+        url: "https://api.cybertino.io/connect/",
+        method: "GET",
+        headers: headers
+   })
+}
+```
+
 ```
 query {
   recommendations(address: "0x8ddD03b89116ba89E28Ef703fe037fF77451e38E") {
