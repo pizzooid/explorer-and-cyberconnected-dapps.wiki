@@ -8,6 +8,22 @@ cURL
 curl 'https://api.cybertino.io/connect/' -H 'Accept-Encoding: gzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{"query":"query {\n  identity(address: \"0x0c493e5fb71428ba99edcb1bbccd925fdd1f48e0\") {\n    ens\n    address\n    followingCount\n    followerCount\n    followers {\n      list {\n        address\n      }\n    }\n    followings {\n      list{\n        address\n      }\n    }\n  }\n}"}' --compressed
 ```
 
+Axios
+
+```javascript
+async function getRequest() {
+  let headers = {
+    "curl https": "://api.cybertino.io/connect/' Accept-Encodinggzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{\"query\":\"query {n  identity(address: \"0x0c493e5fb71428ba99edcb1bbccd925fdd1f48e0\") {n    ensn    addressn    followingCountn    followerCountn    followers {n      list {n        addressn      }n    }n    followings {n      list{n        addressn      }n    }n  }n}\"}' --compressed"
+}
+
+    const response = await axios({
+        url: "https://api.cybertino.io/connect/",
+        method: "GET",
+        headers: headers
+   })
+}
+```
+
 ```
 query {
   identity(address: "0x0c493e5fb71428ba99edcb1bbccd925fdd1f48e0") {
@@ -178,6 +194,22 @@ Taking an address from the 2nd item in the Followers list at the above record
 
 ```bash
 curl 'https://api.cybertino.io/connect/' -H 'Accept-Encoding: gzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{"query":"query {\n  identity(address: \"0x058c802a37b0cece77277a2776b56909e3cd3838\") {\n    ens\n    address\n    followingCount\n    followerCount\n    followers {\n      list {\n        address\n      }\n    }\n    followings {\n      list{\n        address\n      }\n    }\n  }\n}"}' --compressed
+```
+
+Axios
+
+```javascript
+async function getRequest() {
+  let headers = {
+    "curl https": "://api.cybertino.io/connect/' Accept-Encodinggzip, deflate, br' -H 'Content-Type: application/json' -H 'Accept: application/json' -H 'Connection: keep-alive' -H 'DNT: 1' -H 'Origin: https://api.cybertino.io' --data-binary '{\"query\":\"query {n  identity(address: \"0x058c802a37b0cece77277a2776b56909e3cd3838\") {n    ensn    addressn    followingCountn    followerCountn    followers {n      list {n        addressn      }n    }n    followings {n      list{n        addressn      }n    }n  }n}\"}' --compressed"
+}
+
+    const response = await axios({
+        url: "https://api.cybertino.io/connect/",
+        method: "GET",
+        headers: headers
+   })
+}
 ```
 
 ```
